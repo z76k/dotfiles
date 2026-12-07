@@ -1,5 +1,5 @@
 # --- Theme ---
-theme = "Gruvbox Dark"
+theme = "Nord"
 font-family = Maple Mono NF
 font-size = 16
 background-opacity = 0.5

@@ -15,10 +15,16 @@ set synmaxcol=200             " Stop highlighting past column 200
 " ============ Indentation ============
 set autoindent
 set shiftwidth=2 tabstop=2 softtabstop=2 expandtab
+set breakindent 
+set linebreak
 
 " ============ Search ============
 set incsearch
 set ignorecase smartcase
+
+" ============ Sneak ============
+let g:sneak#label = 1          " labels on matches
+let g:sneak#use_ic_scs = 1     " follow ignorecase and smartcase
 
 " ============ Interface ============
 set showmode showcmd
@@ -37,7 +43,7 @@ endif
 " ============ Colors ============
 set termguicolors
 set background=dark
-colorscheme gruvbox
+colorscheme nord
 
 " ============ Backup, swap and undo files ============
 set backup
@@ -78,3 +84,11 @@ vnoremap <silent> <leader> :<c-u>WhichKeyVisual '<Space>'<CR>
 set timeoutlen=500
 
 set shortmess+=I
+
+
+" Notes: one markdown file, outline by indent, <leader>n opens it
+nnoremap <leader>n :edit ~/notes.md<CR>
+augroup notes
+  autocmd!
+  autocmd FileType markdown setlocal foldmethod=indent foldlevel=99 comments=b:-,b:* formatoptions+=ro
+augroup END

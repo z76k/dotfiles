@@ -5,3 +5,8 @@ deps = []
 use = "bennyyip/gruvbox-dark"
 rev = "619fdc5"
 hash = "d4c7003ec6dc4efd5d3a050d5c2f2575"
+
+[[flavor.deps]]
+use = "AdithyanA2005/nord"
+rev = "5bafa82"
+hash = "5b64f098ab4b867de90561685c8f9b32"
