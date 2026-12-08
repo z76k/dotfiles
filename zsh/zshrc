@@ -97,13 +97,13 @@ fquit() {
 
 # ============ 9. Prompt (Pure; brew install pure) ============
 zmodload zsh/nearcolor   # hex colors on 256-color terminals
-zstyle ':prompt:pure:path' color '#00a896'
-zstyle ':prompt:pure:prompt:success' color '#ff7b00'
-zstyle ':prompt:pure:prompt:error' color red
-zstyle ':prompt:pure:git:branch' color '#00a896'
-zstyle ':prompt:pure:git:dirty' color '#ff7b00'
-zstyle ':prompt:pure:git:arrow' color '#ff7b00'
-zstyle ':prompt:pure:execution_time' color '#ff7b00'
+zstyle ':prompt:pure:path' color '#59C2FF'
+zstyle ':prompt:pure:prompt:success' color '#AAD94C'
+zstyle ':prompt:pure:prompt:error' color '#F07178'
+zstyle ':prompt:pure:git:branch' color '#95E6CB'
+zstyle ':prompt:pure:git:dirty' color '#FFB454'
+zstyle ':prompt:pure:git:arrow' color '#FFB454'
+zstyle ':prompt:pure:execution_time' color '#D2A6FF'
 zstyle ':prompt:pure:environment:virtualenv' show no
 zstyle ':prompt:pure:environment:nix-shell' show no
 autoload -U promptinit; promptinit
