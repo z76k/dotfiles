@@ -36,7 +36,7 @@ local function at_prompt()
   local p, err = rex.block.call(terminal, "process", {})
   if not p then return false, tostring(err) end
   local fg = p.foreground
-  if fg and fg.name == "zsh" then return true end
+  if fg and (fg.name == "zsh" or fg.name == "fish") then return true end
   return false, "foreground is " .. tostring(fg and fg.name or "unknown")
 end
 

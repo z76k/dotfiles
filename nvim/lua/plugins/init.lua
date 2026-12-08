@@ -1,6 +1,7 @@
 -- One vim.pack.add call. Neovim asks to confirm on the first launch.
 -- Update with :lua vim.pack.update(). Commit nvim-pack-lock.json.
 vim.pack.add({
+  { src = "https://github.com/catppuccin/nvim", name = "catppuccin" },
   "https://github.com/gbprod/nord.nvim",
   "https://github.com/ibhagwan/fzf-lua",
   "https://github.com/folke/which-key.nvim",

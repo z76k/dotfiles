@@ -1,5 +1,5 @@
 # --- Theme ---
-theme = "Nord"
+theme = "Ayu"
 font-family = Maple Mono NF
 font-size = 16
 background-opacity = 0.5
@@ -20,7 +20,6 @@ copy-on-select = true
 # --- Cursor ---
 cursor-style = block
 cursor-style-blink = false
-cursor-text = cell-background
 mouse-hide-while-typing = true
 cursor-click-to-move = true
 shell-integration-features = no-cursor

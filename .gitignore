@@ -1,6 +1,7 @@
 /*
 !/.gitignore
 !/zsh/
+!/fish/
 !/nvim/
 !/ghostty/
 !/yazi/
@@ -22,3 +23,8 @@ superfile/toggleFooter
 /rex/init.lua.*
 /rex/plugins/*
 !/rex/plugins/file-tools/
+fish/fish_variables
+# Track portable Fish configuration and Fisher manifest only.
+/fish/*
+!/fish/config.fish
+!/fish/fish_plugins

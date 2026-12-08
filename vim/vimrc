@@ -43,8 +43,7 @@ endif
 " ============ Colors ============
 set termguicolors
 set background=dark
-colorscheme nord
-
+colorscheme ayu
 " ============ Backup, swap and undo files ============
 set backup
 set backupdir=$HOME/.vim/files/backup/

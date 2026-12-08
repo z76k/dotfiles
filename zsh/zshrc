@@ -35,6 +35,7 @@ KEYTIMEOUT=1   # no delay when pressing Esc
 
 # ============ 6. Tools ============
 # Order matters: Atuin must come after fzf so Atuin owns Ctrl-R.
+export FZF_DEFAULT_OPTS_FILE="$HOME/.config/fzf/catppuccin-mocha"
 if command -v fzf >/dev/null; then
   eval "$(fzf --zsh)"   # Ctrl-T files, Alt-C directories
   if command -v fd >/dev/null; then
@@ -48,11 +49,6 @@ fi
 command -v zoxide >/dev/null && eval "$(zoxide init zsh)"   # defines z and zi
 command -v atuin  >/dev/null && eval "$(atuin init zsh --disable-up-arrow)"
 command -v direnv >/dev/null && eval "$(direnv hook zsh)"
-
-# Fusion RSS Reader
-export FUSION_PASSWORD="zee76@fusion"
-export FUSION_PORT="5231"
-export FUSION_DB_PATH="$HOME/.local/share/fusion/fusion.db"
 
 # ============ 7. Aliases ============
 if command -v eza >/dev/null; then
