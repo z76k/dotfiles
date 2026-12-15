@@ -65,6 +65,7 @@ alias fdt='fd -e dmg . ~/Downloads -X trash'   # trash all DMGs in Downloads
 alias csync='git -C ~/.config add -A && git -C ~/.config commit -m "Update config" && git -C ~/.config push'
 alias elo='elio'
 alias mt='python3 ~/Developer/memos-tools/memos-tags.py'
+alias sz='source ~/.config/zsh/zshrc'
 
 # ============ 8. Functions ============
 mkcd() { mkdir -p "$1" && cd "$1"; }
