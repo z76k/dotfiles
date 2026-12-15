@@ -14,7 +14,7 @@ export PATH="$HOME/.local/bin:$HOME/bin:$HOME/.cargo/bin:$PATH"
 export PATH="$PATH:$HOME/.lmstudio/bin"   # LM Studio CLI
 
 # ============ 3. Environment ============
-export EDITOR="vim" VISUAL="vim"
+export EDITOR="winc" VISUAL="winc"
 export HOMEBREW_CASK_OPTS="--appdir=$HOME/Applications/apps"
 export HOMEBREW_NO_ASK=1
 export GLAZE_SDK_PATH="$HOME/Library/Application Support/app.glaze.macos.main/sdk/current"
@@ -35,7 +35,7 @@ KEYTIMEOUT=1   # no delay when pressing Esc
 
 # ============ 6. Tools ============
 # Order matters: Atuin must come after fzf so Atuin owns Ctrl-R.
-export FZF_DEFAULT_OPTS_FILE="$HOME/.config/fzf/catppuccin-mocha"
+export FZF_DEFAULT_OPTS_FILE="$HOME/.config/fzf/ayu-dark"
 if command -v fzf >/dev/null; then
   eval "$(fzf --zsh)"   # Ctrl-T files, Alt-C directories
   if command -v fd >/dev/null; then
@@ -63,6 +63,8 @@ alias ge='ghostty +edit-config'
 alias vz='vim ~/.config/zsh/zshrc'
 alias fdt='fd -e dmg . ~/Downloads -X trash'   # trash all DMGs in Downloads
 alias csync='git -C ~/.config add -A && git -C ~/.config commit -m "Update config" && git -C ~/.config push'
+alias elo='elio'
+alias mt='python3 ~/Developer/memos-tools/memos-tags.py'
 
 # ============ 8. Functions ============
 mkcd() { mkdir -p "$1" && cd "$1"; }
